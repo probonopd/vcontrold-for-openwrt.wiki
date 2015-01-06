@@ -1,5 +1,11 @@
 # Welcome to the vcontrold-for-openwrt wiki!
 
+## Mechanical construction
+
+![0](https://cloud.githubusercontent.com/assets/2480569/5628243/d56d4a34-95a4-11e4-800e-b381a3b31c90.JPG)
+![1](https://cloud.githubusercontent.com/assets/2480569/5628244/d56e61c6-95a4-11e4-920e-d2d1d3ea9ee5.jpg)
+![2](https://cloud.githubusercontent.com/assets/2480569/5628245/d5981066-95a4-11e4-8cb1-a50b65875b5d.JPG)
+
 ## Commands
 
 Commands are defined in ```/etc/vcontrold/vito.xml```. For the Vitotronic 200 KW 2, they are:
