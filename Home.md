@@ -1,9 +1,21 @@
 # Welcome to the vcontrold-for-openwrt wiki!
 
 ## Mechanical construction
+
+The entire electronics is hidden away in the red lid that covers the Optolink interface when the lid is closed, as you can see here. Note that at the bottom-left of the picture, there are two holes: one houses the infrared LED sender and the other houses the infrared phototransistor receiver. So when the lid is closed, sender and receiver are perfectly aligned with the heating system's Optolink interface of the heating system. Thus, we do not need a separate housing for the Optolink adapter, as the whole Optolink adapter is neatly hidden away in the original red cover of the heating system.
+
 ![1](https://cloud.githubusercontent.com/assets/2480569/5628327/c78dcd5c-95a5-11e4-8e85-4c21cc175d70.jpg)
+
+The red lid itself actually is hollow, which allows us to mount the electronics for the Optolink adapter inside the red lid.
+
 ![2](https://cloud.githubusercontent.com/assets/2480569/5628243/d56d4a34-95a4-11e4-800e-b381a3b31c90.JPG)
+
+LED and phototransistor are "mounted" in the holes with the help of some PVC isolation from a telephone cable, which I wrapped around the LED and phototransistor housing to make it fit snugly into the holes. Also the legs of the LED and phototransistor were bent in a way that prevents them from coming loose easily.
+
 ![3](https://cloud.githubusercontent.com/assets/2480569/5628244/d56e61c6-95a4-11e4-920e-d2d1d3ea9ee5.jpg)
+
+The circuit is pretty simple, no PCB is required, I used a small solderless breadboard which I glued to the inside of the red lid.
+
 ![4](https://cloud.githubusercontent.com/assets/2480569/5628245/d5981066-95a4-11e4-8cb1-a50b65875b5d.JPG)
 
 ## Commands
